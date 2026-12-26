@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云顶金矿 · 像素采矿记</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101e30;color:#fff6d6;font-family:"Microsoft YaHei",sans-serif;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#254359,#101928 80%)}
+main{width:min(96vw,1280px,calc((100svh - 132px)*1.6));min-width:min(96vw,480px)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{margin-bottom:14px}
+h1{font-size:clamp(20px,3vw,32px);letter-spacing:3px;margin:0;text-shadow:0 3px #804122}
+b{color:#ffcf50}
+button,kbd{background:#263e51;color:#fff2cd;border:2px solid #547184;border-radius:5px;box-shadow:0 3px #081421;font:inherit;padding:5px 10px}
+button{cursor:pointer;margin-left:6px}button:hover{background:#406079}
+canvas{display:block;width:100%;image-rendering:pixelated;cursor:crosshair;touch-action:none;outline:4px solid #081421;box-shadow:0 7px #070e19}
+footer{margin-top:20px;color:#b6ced7;font-size:clamp(12px,1.4vw,16px)}kbd{padding:2px 6px}
+@media(max-width:600px){button{font-size:12px;padding:5px}footer{flex-wrap:wrap}kbd{display:none}}
+</style>
+<main>
+<header><h1><b>◆</b> 云顶金矿</h1><div><button id="sound">声音 开</button><button id="pause">暂停</button><button id="reset">重开</button></div></header>
+<canvas width="480" height="300" aria-label="云顶金矿，点击或按空格出钩"></canvas>
+<footer><span><kbd>空格</kbd> 点击画面出钩　<kbd>↑</kbd> 拉回时点击丢弃</span><span>蓝钻 220 · 大金块 140 · 小金块 65 · 石头 15</span><span id="best"></span></footer>
+</main>
+<script src="game.js"></script>
+</html>
+
